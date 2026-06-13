@@ -1,0 +1,35 @@
+{
+  "status": true,
+  "errorId": "Success",
+  "type": "chart",
+  "id": "",
+  "title": "",
+  "description": "",
+  "date": "2022-07-07",
+  "artists": [
+    {
+      "type": "artist",
+      "id": "",
+      "shareUrl": "https://...",
+      "visuals": {
+        "avatar": [
+          {
+            "url": "https://...",
+            "width": 640,
+            "height": 640
+          }
+        ]
+      },
+      "chartData": {
+        "currentRank": 1,
+        "previousRank": 1,
+        "peakRank": 1,
+        "peakDate": "2021-10-28",
+        "entryRank": 2,
+        "entryDate": "2021-10-21",
+        "appearancesOnChart": 38,
+        "consecutiveAppearancesOnChart": 38
+      }
+    }
+  ]
+}

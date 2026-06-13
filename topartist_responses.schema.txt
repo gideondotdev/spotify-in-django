@@ -1,0 +1,94 @@
+{
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "boolean"
+    },
+    "errorId": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string"
+    },
+    "artists": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string"
+          },
+          "shareUrl": {
+            "type": "string"
+          },
+          "visuals": {
+            "type": "object",
+            "properties": {
+              "avatar": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "url": {
+                      "type": "string"
+                    },
+                    "width": {
+                      "type": "integer"
+                    },
+                    "height": {
+                      "type": "integer"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "chartData": {
+            "type": "object",
+            "properties": {
+              "currentRank": {
+                "type": "integer"
+              },
+              "previousRank": {
+                "type": "integer"
+              },
+              "peakRank": {
+                "type": "integer"
+              },
+              "peakDate": {
+                "type": "string"
+              },
+              "entryRank": {
+                "type": "integer"
+              },
+              "entryDate": {
+                "type": "string"
+              },
+              "appearancesOnChart": {
+                "type": "integer"
+              },
+              "consecutiveAppearancesOnChart": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
